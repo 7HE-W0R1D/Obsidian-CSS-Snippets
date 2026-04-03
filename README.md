@@ -5,6 +5,9 @@ My custom obsidian css
 Use Callout to highlight blocks of texts, paired with unique block id to link to other documents.
 Different pastel colors
 
-<img width="755" height="357" alt="Screenshot 2026-04-03 at 11 32 32 AM" src="https://github.com/user-attachments/assets/993f1256-9691-44f5-962f-35e39a3ed0ae" />
+<img width="755" height="316" alt="Screenshot 2026-04-03 at 11 43 00 AM" src="https://github.com/user-attachments/assets/71f6855b-5f4b-4548-bcc6-b86bee4fb112" />
+<img width="755" height="277" alt="Screenshot 2026-04-03 at 11 43 12 AM" src="https://github.com/user-attachments/assets/309f1a0b-9b9d-4b41-b0e3-4729f9884d28" />
 
-<img width="755" height="608" alt="Screenshot 2026-04-03 at 11 33 43 AM" src="https://github.com/user-attachments/assets/9edf6e3b-d3dd-44a8-bb3a-109e0b93ca6d" />
+
+<img width="755" height="608" alt="Screenshot 2026-04-03 at 11 42 23 AM" src="https://github.com/user-attachments/assets/1af46dfa-e1a8-4346-a8e5-3d71eebf653e" />
+<img width="755" height="608" alt="Screenshot 2026-04-03 at 11 42 40 AM" src="https://github.com/user-attachments/assets/e36f4027-2972-4944-a45f-a60a7792541d" />
