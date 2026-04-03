@@ -1,0 +1,51 @@
+/* 基础布局：适用于所有以 highlight 开头的 Callout */
+.callout[data-callout^="highlight"] {
+    --callout-icon: quote;
+    background-color: transparent;
+    border: none;
+    border-left: 12px solid rgb(var(--callout-color));
+    padding: 10px 15px;
+    margin: 16px 0;
+    border-radius: 4px;
+}
+
+.callout[data-callout^="highlight"] > .callout-title {
+    color: rgb(var(--callout-color));
+}
+
+.callout[data-callout^="highlight"] > .callout-content {
+    color: inherit;
+}
+
+/* 颜色定义：严格按照 RGB 变量赋值 */
+
+/* 黄色：默认 highlight 以及 highlight-yellow */
+.callout[data-callout="highlight"],
+.callout[data-callout="highlight-yellow"] {
+    --callout-color: 252, 237, 181;
+}
+
+/* 绿色：Sage 灰绿 */
+.callout[data-callout="highlight-green"] {
+    --callout-color: 163, 190, 140;
+}
+
+/* 蓝色：Dusty Blue 雾霾蓝 */
+.callout[data-callout="highlight-blue"] {
+    --callout-color: 129, 161, 193;
+}
+
+/* 红色：Muted Rose 藕粉色 */
+.callout[data-callout="highlight-red"] {
+    --callout-color: 242, 170, 170;
+}
+
+/* 紫色：Lavender 丁香紫 */
+.callout[data-callout="highlight-purple"] {
+    --callout-color: 180, 142, 173;
+}
+
+/* 灰色：Paper Gray 纸草灰 */
+.callout[data-callout="highlight-gray"] {
+    --callout-color: 200, 200, 200;
+}
